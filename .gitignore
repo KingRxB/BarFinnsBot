@@ -1,0 +1,20 @@
+# Environment Variables
+.env
+
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+bin/
+main
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+tmp/
